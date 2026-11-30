@@ -9,3 +9,5 @@
 - Capture matched baseline and modified scenes; compare timing, inputs, save/load and performance before accepting any visual change.
 - GTX 1050 2 GB is provisional conservative baseline; no mandatory ray tracing. Measure on actual hardware.
 - Bootstrap commits on main are allowed for the empty repository. Subsequent experimental changes should use branches and reviewed pull requests.
+
+- For reverse engineering, read `.agents/skills/path-of-neo-research/SKILL.md` and `docs/development.md` before choosing tools.

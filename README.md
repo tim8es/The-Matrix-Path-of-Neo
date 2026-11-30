@@ -20,3 +20,6 @@ The inventory reads files and produces local metadata, not extracted assets. The
 
 ## Status
 M0: research and tooling bootstrap. No compatibility, rendering, animation or performance claims until tested against a legally obtained installation. See docs/roadmap.md and docs/research.md.
+
+## Developer workflow
+See [development runbook](docs/development.md). Run `python -m tools.preflight <game_root> --output local/preflight.json` to combine inventory and static API evidence. The project-specific research skill is in `.agents/skills/path-of-neo-research/`.
