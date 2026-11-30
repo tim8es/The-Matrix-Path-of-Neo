@@ -14,7 +14,7 @@ $parent = [IO.Path]::GetDirectoryName($path)
 if (-not (Test-Path -LiteralPath $parent)) { New-Item -ItemType Directory -Path $parent | Out-Null }
 Start-Sleep -Seconds $DelaySeconds
 $bounds = [Windows.Forms.Screen]::PrimaryScreen.Bounds
-$bitmap = New-Object Drawing.Bitmap($bounds.Width, $bounds.Height, [Drawing.Imaging.PixelFormat]::Format24bppRgb)
+$bitmap = [Drawing.Bitmap]::new($bounds.Width, $bounds.Height, [Drawing.Imaging.PixelFormat]::Format24bppRgb)
 $graphics = [Drawing.Graphics]::FromImage($bitmap)
 try {
     $graphics.CopyFromScreen($bounds.Location, [Drawing.Point]::Empty, $bounds.Size)
