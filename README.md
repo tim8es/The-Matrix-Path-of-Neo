@@ -23,3 +23,5 @@ M0: research and tooling bootstrap. No compatibility, rendering, animation or pe
 
 ## Developer workflow
 See [development runbook](docs/development.md). Run `python -m tools.preflight <game_root> --output local/preflight.json` to combine inventory and static API evidence. The project-specific research skill is in `.agents/skills/path-of-neo-research/`.
+
+The local harness includes tool discovery, explicit Windows launchers, staged hash-verified overlays, capture comparison and frame-time statistics. See [the runbook](docs/development.md) for commands and limitations. Real external tools and game execution require local validation.
