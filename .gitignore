@@ -1,0 +1,13 @@
+local/
+game/
+original/
+captures/
+build/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+*.exe
+*.iso
+*.pak
+*.dll
