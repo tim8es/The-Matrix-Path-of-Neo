@@ -1,0 +1,7 @@
+{
+  "ghidra": "C:/tools/ghidra/support/analyzeHeadless.bat",
+  "blender": "C:/Program Files/Blender Foundation/Blender/blender.exe",
+  "apitrace": "C:/tools/apitrace/bin/apitrace.exe",
+  "presentmon": "C:/tools/PresentMon/PresentMon.exe",
+  "texconv": "C:/tools/DirectXTex/texconv.exe"
+}
